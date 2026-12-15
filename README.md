@@ -76,7 +76,7 @@ receipts from `samples/`.
 ### Tests and evaluation
 
 ```powershell
-uv run pytest                            # 34 offline tests (no API calls: mocked client + fake embeddings)
+uv run pytest                            # 37 offline tests (no API calls: mocked client + fake embeddings)
 uv run python -m evaluation.run_eval     # full evaluation (calls the API, ~10-15 min), writes evaluation/results/
 ```
 
