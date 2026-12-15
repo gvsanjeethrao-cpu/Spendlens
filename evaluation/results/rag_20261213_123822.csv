@@ -1,0 +1,16 @@
+query,relevant_receipt_ids,retrieved_receipt_ids,precision_at_5,recall_at_5,reciprocal_rank,numpy_ranking_matches_chroma
+handwritten note about a client meeting,[5],"[5, 8, 24, 27, 38]",0.2,1.0,1.0,true
+steak and salmon dinner with wine,[2],"[2, 13, 7, 3, 1]",0.2,1.0,1.0,true
+winter coat and beanie,"[3, 32]","[3, 32, 22, 27, 5]",0.4,1.0,1.0,true
+pain reliever and vitamins from the pharmacy,"[4, 25, 40]","[4, 25, 40, 26, 16]",0.6,1.0,1.0,true
+electricity bill,"[10, 30]","[10, 30, 31, 21, 22]",0.4,1.0,1.0,true
+coffee and a croissant in Paris,[7],"[7, 5, 24, 6, 12]",0.2,1.0,1.0,true
+finance textbook,"[8, 18, 36]","[18, 8, 36, 37, 4]",0.6,1.0,1.0,true
+parking garage,[9],"[9, 34, 22, 30, 2]",0.2,1.0,1.0,true
+"fresh vegetables, fruit and chicken from the grocery store","[1, 11, 13]","[1, 13, 11, 12, 14]",0.6,1.0,1.0,true
+turkey sandwich lunch,[6],"[6, 12, 11, 14, 5]",0.2,1.0,1.0,true
+running shoes,[33],"[33, 39, 3, 32, 37]",0.2,1.0,1.0,true
+flight and hotel for a trip,"[34, 35]","[34, 35, 19, 7, 22]",0.4,1.0,1.0,true
+haircut,[27],"[27, 3, 26, 6, 2]",0.2,1.0,1.0,true
+food delivery order,[20],"[20, 23, 12, 19, 6]",0.2,1.0,1.0,true
+gasoline fill-up,[21],"[21, 30, 9, 10, 19]",0.2,1.0,1.0,true

@@ -1,0 +1,19 @@
+# secrets
+.env
+*.env
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# app data (SQLite, Chroma, uploads) and evaluation scratch DB
+data/
+evaluation/dataset/eval_data/
+backend/app/prompts/examples/.ocr_cache/
+
+# frontend
+frontend/node_modules/
+frontend/dist/

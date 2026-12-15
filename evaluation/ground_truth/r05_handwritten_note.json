@@ -1,0 +1,37 @@
+{
+  "vendor_name": "Blue Bottle Cafe",
+  "transaction_date": "2026-11-14",
+  "transaction_time": "08:37",
+  "receipt_number": "BB-2231",
+  "line_items": [
+    {
+      "description": "Oat Latte",
+      "quantity": "1",
+      "unit_price": "6.25",
+      "line_total": "6.25"
+    },
+    {
+      "description": "Almond Croissant",
+      "quantity": "1",
+      "unit_price": "4.75",
+      "line_total": "4.75"
+    }
+  ],
+  "subtotal": "11.00",
+  "tax": "0.73",
+  "discounts": null,
+  "additional_charges": [],
+  "handwritten_tip": "2.00",
+  "handwritten_notes": [
+    "Client meeting - Acme",
+    "expense to project"
+  ],
+  "printed_total": "11.73",
+  "handwritten_total": "13.73",
+  "currency": "USD",
+  "payment_method": "APPLE PAY",
+  "category": "Food & Dining",
+  "source_file": "r05_handwritten_note.jpg",
+  "readable": true,
+  "has_prompt_injection": false
+}

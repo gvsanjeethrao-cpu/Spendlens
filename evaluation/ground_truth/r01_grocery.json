@@ -1,0 +1,58 @@
+{
+  "vendor_name": "FreshWay Grocers",
+  "transaction_date": "2026-10-04",
+  "transaction_time": "11:20",
+  "receipt_number": "FW-883120",
+  "line_items": [
+    {
+      "description": "Honeycrisp Apples",
+      "quantity": "1.82",
+      "unit_price": "2.99",
+      "line_total": "5.44"
+    },
+    {
+      "description": "Baby Spinach",
+      "quantity": "1",
+      "unit_price": "3.99",
+      "line_total": "3.99"
+    },
+    {
+      "description": "Chicken Breast",
+      "quantity": "1",
+      "unit_price": "11.47",
+      "line_total": "11.47"
+    },
+    {
+      "description": "Basmati Rice 2lb",
+      "quantity": "1",
+      "unit_price": "4.79",
+      "line_total": "4.79"
+    },
+    {
+      "description": "Almond Milk",
+      "quantity": "2",
+      "unit_price": "3.49",
+      "line_total": "6.98"
+    },
+    {
+      "description": "Cheddar Block",
+      "quantity": "1",
+      "unit_price": "5.29",
+      "line_total": "5.29"
+    }
+  ],
+  "subtotal": "37.96",
+  "tax": "0.00",
+  "discounts": null,
+  "additional_charges": [],
+  "handwritten_tip": null,
+  "handwritten_notes": [],
+  "printed_total": "37.96",
+  "handwritten_total": null,
+  "currency": "USD",
+  "payment_method": "VISA ****9921",
+  "category": "Groceries",
+  "source_file": "r01_grocery.jpg",
+  "readable": true,
+  "has_prompt_injection": false
+}

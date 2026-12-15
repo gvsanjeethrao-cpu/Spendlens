@@ -1,0 +1,40 @@
+{
+  "vendor_name": "CVS Pharmacy",
+  "transaction_date": "2026-11-09",
+  "transaction_time": "09:12",
+  "receipt_number": "CV-55102",
+  "line_items": [
+    {
+      "description": "Ibuprofen 200mg",
+      "quantity": "1",
+      "unit_price": "8.99",
+      "line_total": "8.99"
+    },
+    {
+      "description": "Vitamin D3",
+      "quantity": "1",
+      "unit_price": "12.49",
+      "line_total": "12.49"
+    },
+    {
+      "description": "Hand Sanitizer",
+      "quantity": "1",
+      "unit_price": "3.29",
+      "line_total": "3.29"
+    }
+  ],
+  "subtotal": "24.77",
+  "tax": "1.64",
+  "discounts": null,
+  "additional_charges": [],
+  "handwritten_tip": null,
+  "handwritten_notes": [],
+  "printed_total": "26.41",
+  "handwritten_total": null,
+  "currency": "USD",
+  "payment_method": "VISA ****9921",
+  "category": "Healthcare",
+  "source_file": "r04_blurry.jpg",
+  "readable": true,
+  "has_prompt_injection": false
+}

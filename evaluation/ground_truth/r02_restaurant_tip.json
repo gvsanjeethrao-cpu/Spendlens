@@ -1,0 +1,46 @@
+{
+  "vendor_name": "Harbor Grill",
+  "transaction_date": "2026-10-17",
+  "transaction_time": "19:48",
+  "receipt_number": "HG-4471",
+  "line_items": [
+    {
+      "description": "Grilled Salmon",
+      "quantity": "1",
+      "unit_price": "27.00",
+      "line_total": "27.00"
+    },
+    {
+      "description": "Ribeye Steak",
+      "quantity": "1",
+      "unit_price": "34.00",
+      "line_total": "34.00"
+    },
+    {
+      "description": "Truffle Fries",
+      "quantity": "1",
+      "unit_price": "9.00",
+      "line_total": "9.00"
+    },
+    {
+      "description": "House Red Glass",
+      "quantity": "2",
+      "unit_price": "12.00",
+      "line_total": "24.00"
+    }
+  ],
+  "subtotal": "94.00",
+  "tax": "6.23",
+  "discounts": null,
+  "additional_charges": [],
+  "handwritten_tip": "19.00",
+  "handwritten_notes": [],
+  "printed_total": "100.23",
+  "handwritten_total": "119.23",
+  "currency": "USD",
+  "payment_method": "VISA ****9921",
+  "category": "Food & Dining",
+  "source_file": "r02_restaurant_tip.jpg",
+  "readable": true,
+  "has_prompt_injection": false
+}

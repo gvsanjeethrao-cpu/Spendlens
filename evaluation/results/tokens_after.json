@@ -1,0 +1,18 @@
+{
+ "receipt_processing": {
+  "calls": 4,
+  "input": 16960,
+  "cached": 16948,
+  "output": 677,
+  "reasoning": 0,
+  "uncached_input": 12
+ },
+ "chat": {
+  "calls": 8,
+  "input": 21362,
+  "cached": 19982,
+  "output": 630,
+  "reasoning": 0,
+  "uncached_input": 1380
+ }
+}

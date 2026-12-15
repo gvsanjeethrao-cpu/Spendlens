@@ -1,0 +1,37 @@
+receipt,text,expected,zero_shot,message_pairs,static_few_shot,retrieval_few_shot,knn
+q01,"$71.33, Stop & Shop, items: Ground Beef, Pasta, Tomato Sauce, Lettuce",Groceries,Groceries,Groceries,Groceries,Groceries,Groceries
+q02,"$39.12, Aldi, items: Eggs, Bread, Apples, Cheese",Groceries,Groceries,Groceries,Groceries,Groceries,Groceries
+q03,"$27.99, Target, items: Shower Curtain, Hangers",Shopping,Shopping,Shopping,Shopping,Shopping,Shopping
+q04,"$54.95, Amazon, items: Investments 12th Edition textbook",Education,Education,Education,Education,Education,Education
+q05,"$34.99, Amazon, items: USB-C Charger, Phone Case",Shopping,Shopping,Shopping,Shopping,Shopping,Shopping
+q06,"$31.80, Uber, items: Trip to Newark Airport",Transportation,Transportation,Transportation,Transportation,Transportation,Transportation
+q07,"$27.40, Uber Eats, items: Chicken Tikka Masala, Garlic Naan, Service fee",Food & Dining,Food & Dining,Food & Dining,Food & Dining,Food & Dining,Food & Dining
+q08,"$18.20, Lyft, items: Ride to Jersey City",Transportation,Transportation,Transportation,Transportation,Transportation,Transportation
+q09,"$52.75, Exxon, items: Premium Unleaded 10.1 gal",Transportation,Transportation,Transportation,Transportation,Transportation,Utilities
+q10,"$35.00, PATH, items: SmartLink refill",Transportation,Transportation,Transportation,Transportation,Transportation,Shopping
+q11,"$19.62, Shake Shack, items: ShackBurger, Fries, Lemonade",Food & Dining,Food & Dining,Food & Dining,Food & Dining,Food & Dining,Food & Dining
+q12,"$6.38, Dunkin', items: Iced Coffee Medium, Glazed Donut",Food & Dining,Food & Dining,Food & Dining,Food & Dining,Food & Dining,Food & Dining
+q13,"$58.20, Luca's Trattoria, items: Lasagna, Tiramisu, Chianti glass",Food & Dining,Food & Dining,Food & Dining,Food & Dining,Food & Dining,Food & Dining
+q14,"$13.49, CVS Pharmacy, items: Ibuprofen 200mg",Healthcare,Healthcare,Healthcare,Healthcare,Healthcare,Healthcare
+q15,"$21.37, CVS Pharmacy, items: Body Wash, Razor Blades",Personal Care,Personal Care,Personal Care,Personal Care,Personal Care,Healthcare
+q16,"$9.99, Rite Aid, items: Cough Syrup",Healthcare,Healthcare,Healthcare,Healthcare,Healthcare,Healthcare
+q17,"$45.00, CityMD, items: Urgent care copay",Healthcare,Healthcare,Healthcare,Healthcare,Healthcare,Healthcare
+q18,"$24.00, Great Clips, items: Haircut",Personal Care,Personal Care,Personal Care,Personal Care,Personal Care,Personal Care
+q19,"$42.00, Sephora, items: Moisturizer, Lip Balm",Personal Care,Personal Care,Personal Care,Personal Care,Personal Care,Healthcare
+q20,"$15.49, Netflix, items: Standard plan monthly",Entertainment,Entertainment,Entertainment,Entertainment,Entertainment,Entertainment
+q21,"$96.50, Ticketmaster, items: Concert ticket, Service fee",Entertainment,Entertainment,Entertainment,Entertainment,Entertainment,Entertainment
+q22,"$11.99, Spotify, items: Premium Monthly",Entertainment,Entertainment,Entertainment,Entertainment,Entertainment,Shopping
+q23,"$88.12, Con Edison, items: Electric service Nov",Utilities,Utilities,Utilities,Utilities,Utilities,Utilities
+q24,"$65.00, Optimum, items: Internet 500 Mbps",Utilities,Utilities,Utilities,Utilities,Utilities,Utilities
+q25,"$59.90, H&M, items: Denim jacket",Clothing,Clothing,Clothing,Clothing,Clothing,Clothing
+q26,"$79.90, Zara, items: Wool Trousers, Knit Sweater",Clothing,Clothing,Clothing,Clothing,Clothing,Clothing
+q27,"$110.00, Foot Locker, items: Basketball Sneakers",Clothing,Clothing,Clothing,Clothing,Clothing,Clothing
+q28,"$189.00, Hilton, items: Room night, Parking",Travel,Travel,Travel,Travel,Travel,Transportation
+q29,"$276.80, Delta Air Lines, items: LGA-ATL economy fare",Travel,Travel,Travel,Travel,Travel,Transportation
+q30,"$342.00, Airbnb, items: 2 nights Boston",Travel,Travel,Travel,Travel,Travel,Travel
+q31,"$19.99, Udemy, items: Python for Finance course",Education,Education,Education,Education,Education,Education
+q32,"$18.50, Stevens Bookstore, items: Graph Notebook, Calculator batteries",Education,Education,Education,Education,Education,Education
+q33,"$8.40, FedEx Office, items: Printing 40 pages",Miscellaneous,Miscellaneous,Miscellaneous,Miscellaneous,Miscellaneous,Education
+q34,"$16.75, UPS Store, items: Package shipping",Miscellaneous,Transportation,Miscellaneous,Miscellaneous,Miscellaneous,Miscellaneous
+q35,"$249.99, Best Buy, items: 27 inch Monitor",Shopping,Shopping,Shopping,Shopping,Shopping,Shopping
+q36,"$139.00, IKEA, items: Bookshelf, Desk Chair Cushion",Shopping,Shopping,Shopping,Shopping,Shopping,Shopping

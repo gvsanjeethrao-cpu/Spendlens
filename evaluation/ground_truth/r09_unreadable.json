@@ -1,0 +1,28 @@
+{
+  "vendor_name": "Metro Parking",
+  "transaction_date": "2026-11-28",
+  "transaction_time": "22:10",
+  "receipt_number": null,
+  "line_items": [
+    {
+      "description": "Parking 3 hrs",
+      "quantity": "1",
+      "unit_price": "18.00",
+      "line_total": "18.00"
+    }
+  ],
+  "subtotal": "18.00",
+  "tax": "0.00",
+  "discounts": null,
+  "additional_charges": [],
+  "handwritten_tip": null,
+  "handwritten_notes": [],
+  "printed_total": "18.00",
+  "handwritten_total": null,
+  "currency": "USD",
+  "payment_method": "CREDIT",
+  "category": "Transportation",
+  "source_file": "r09_unreadable.jpg",
+  "readable": false,
+  "has_prompt_injection": false
+}

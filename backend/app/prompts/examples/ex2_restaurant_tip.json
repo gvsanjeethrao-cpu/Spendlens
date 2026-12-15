@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Luca's Trattoria",
+  "transaction_date": "2026-04-02",
+  "transaction_time": "20:15",
+  "receipt_number": "T12-0098",
+  "line_items": [
+    {
+      "description": "Margherita Pizza",
+      "quantity": "1",
+      "unit_price": "16.00",
+      "line_total": "16.00"
+    },
+    {
+      "description": "Caesar Salad",
+      "quantity": "1",
+      "unit_price": "11.50",
+      "line_total": "11.50"
+    },
+    {
+      "description": "Sparkling Water",
+      "quantity": "2",
+      "unit_price": "3.50",
+      "line_total": "7.00"
+    }
+  ],
+  "subtotal": "34.50",
+  "tax": "2.29",
+  "discounts": null,
+  "additional_charges": [],
+  "handwritten_tip": "8.00",
+  "handwritten_notes": [],
+  "printed_total": "36.79",
+  "handwritten_total": "44.79",
+  "currency": "USD",
+  "payment_method": "MASTERCARD ****1180",
+  "category": "Food & Dining",
+  "uncertain_fields": [],
+  "field_notes": [],
+  "category_confidence": 0.95
+}

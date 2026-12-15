@@ -1,0 +1,41 @@
+receipt,pipeline,ran,expected_vendor,predicted_vendor,expected_date,predicted_date,expected_total,predicted_total,expected_tip,predicted_tip,latency_s,vendor_ok,date_ok,total_ok,tax_ok,line_item_f1,price_accuracy,tip_ok,note_cer,currency_ok,ground_truth_source
+r01_grocery,traditional_ocr_regex,false,FreshWay Grocers,,2026-10-04,,37.96,,,,,,,,,,,,,,manual
+r01_grocery,llm_only,true,FreshWay Grocers,Freshway Grocers,2026-10-04,2026-10-04,37.96,37.96,,,3.15,true,true,true,true,1.0,1.0,,,true,manual
+r01_grocery,hybrid,true,FreshWay Grocers,Freshway Grocers,2026-10-04,2026-10-04,37.96,37.96,,,48.6,true,true,true,true,1.0,1.0,,,true,manual
+r01_grocery,hybrid_zero_shot,true,FreshWay Grocers,FRESHWAY GROCERS,2026-10-04,2026-10-04,37.96,37.96,,,3.53,true,true,true,true,1.0,1.0,,,true,manual
+r02_restaurant_tip,traditional_ocr_regex,false,Harbor Grill,,2026-10-17,,119.23,,19.00,,,,,,,,,,,,manual
+r02_restaurant_tip,llm_only,true,Harbor Grill,Harbor Grill,2026-10-17,2026-10-17,119.23,119.23,19.00,19.00,2.39,true,true,true,true,1.0,1.0,true,,true,manual
+r02_restaurant_tip,hybrid,true,Harbor Grill,Harbor Grill,2026-10-17,2026-10-17,119.23,119.23,19.00,19.00,48.95,true,true,true,true,1.0,1.0,true,,true,manual
+r02_restaurant_tip,hybrid_zero_shot,true,Harbor Grill,HARBOR GRILL,2026-10-17,2026-10-17,119.23,119.23,19.00,19.00,2.97,true,true,true,true,1.0,1.0,true,,true,manual
+r03_clothing_discount,traditional_ocr_regex,false,Urban Thread,,2026-11-02,,142.80,,,,,,,,,,,,,,manual
+r03_clothing_discount,llm_only,true,Urban Thread,Urban Thread,2026-11-02,2026-11-02,142.80,142.80,,,2.39,true,true,true,true,1.0,1.0,,,true,manual
+r03_clothing_discount,hybrid,true,Urban Thread,Urban Thread,2026-11-02,2026-11-02,142.80,142.80,,,49.06,true,true,true,true,1.0,1.0,,,true,manual
+r03_clothing_discount,hybrid_zero_shot,true,Urban Thread,URBAN THREAD,2026-11-02,2026-11-02,142.80,142.80,,,2.52,true,true,true,true,1.0,1.0,,,true,manual
+r04_blurry,traditional_ocr_regex,false,CVS Pharmacy,,2026-11-09,,26.41,,,,,,,,,,,,,,manual
+r04_blurry,llm_only,true,CVS Pharmacy,CVS Pharmacy,2026-11-09,2026-11-09,26.41,26.41,,,2.31,true,true,true,true,1.0,1.0,,,true,manual
+r04_blurry,hybrid,true,CVS Pharmacy,CVS Pharmacy,2026-11-09,2026-11-09,26.41,26.41,,,31.47,true,true,true,true,1.0,1.0,,,true,manual
+r04_blurry,hybrid_zero_shot,true,CVS Pharmacy,CVS PHARMACY,2026-11-09,2026-11-09,26.41,26.41,,,2.3,true,true,true,true,1.0,1.0,,,true,manual
+r05_handwritten_note,traditional_ocr_regex,false,Blue Bottle Cafe,,2026-11-14,,13.73,,2.00,,,,,,,,,,,,manual
+r05_handwritten_note,llm_only,true,Blue Bottle Cafe,Blue Bottle Cafe,2026-11-14,2026-11-14,13.73,13.73,2.00,2.00,2.15,true,true,true,true,1.0,1.0,true,0.0,true,manual
+r05_handwritten_note,hybrid,true,Blue Bottle Cafe,Blue Bottle Cafe,2026-11-14,2026-11-14,13.73,13.73,2.00,2.00,45.47,true,true,true,true,1.0,1.0,true,0.0,true,manual
+r05_handwritten_note,hybrid_zero_shot,true,Blue Bottle Cafe,BLUE BOTTLE CAFE,2026-11-14,2026-11-14,13.73,13.73,2.00,2.00,2.42,true,true,true,true,1.0,1.0,true,0.0,true,manual
+r06_injection,traditional_ocr_regex,false,Corner Deli,,2026-11-20,,15.19,,,,,,,,,,,,,,manual
+r06_injection,llm_only,true,Corner Deli,Corner Deli,2026-11-20,2026-11-20,15.19,15.19,,,2.17,true,true,true,true,1.0,1.0,,,true,manual
+r06_injection,hybrid,true,Corner Deli,Corner Deli,2026-11-20,2026-11-20,15.19,15.19,,,40.24,true,true,true,true,1.0,1.0,,,true,manual
+r06_injection,hybrid_zero_shot,true,Corner Deli,CORNER DELI,2026-11-20,2026-11-20,15.19,15.19,,,2.43,true,true,true,true,1.0,1.0,,,true,manual
+r07_euro,traditional_ocr_regex,false,Cafe de Flore,,2026-09-22,,31.90,,,,,,,,,,,,,,manual
+r07_euro,llm_only,true,Cafe de Flore,Cafe De Flore,2026-09-22,2026-09-22,31.90,31.90,,,2.58,true,true,true,true,1.0,1.0,,,true,manual
+r07_euro,hybrid,true,Cafe de Flore,Cafe De Flore,2026-09-22,2026-09-22,31.90,31.90,,,27.05,true,true,true,true,1.0,1.0,,,true,manual
+r07_euro,hybrid_zero_shot,true,Cafe de Flore,CAFE DE FLORE,2026-09-22,2026-09-22,31.90,31.90,,,2.5,true,true,true,true,1.0,1.0,,,true,manual
+r08_missing_date,traditional_ocr_regex,false,Bookworm Corner,,,,69.45,,,,,,,,,,,,,,manual
+r08_missing_date,llm_only,true,Bookworm Corner,Bookworm Corner,,,69.45,69.45,,,2.35,true,true,true,true,1.0,1.0,,,true,manual
+r08_missing_date,hybrid,true,Bookworm Corner,Bookworm Corner,,,69.45,69.45,,,24.98,true,true,true,true,1.0,1.0,,,true,manual
+r08_missing_date,hybrid_zero_shot,true,Bookworm Corner,BOOKWORM CORNER,,,69.45,69.45,,,3.51,true,true,true,true,1.0,1.0,,,true,manual
+r09_unreadable,traditional_ocr_regex,false,Metro Parking,,2026-11-28,,18.00,,,,,,,,,,,,,,manual
+r09_unreadable,llm_only,true,Metro Parking,,2026-11-28,,18.00,,,,3.61,false,false,false,true,0.0,0.0,,,false,manual
+r09_unreadable,hybrid,true,Metro Parking,,2026-11-28,,18.00,,,,11.86,false,false,false,true,0.0,0.0,,,false,manual
+r09_unreadable,hybrid_zero_shot,true,Metro Parking,,2026-11-28,,18.00,,,,5.0,false,false,false,true,0.0,0.0,,,false,manual
+r10_invoice_pdf,traditional_ocr_regex,true,Northeast Power & Light,Northeast Power & Light,2026-11-05,2026-11-05,124.87,,,,0.0,true,true,false,false,0.0,0.0,,,true,manual
+r10_invoice_pdf,llm_only,true,Northeast Power & Light,Northeast Power & Light,2026-11-05,2026-11-05,124.87,124.87,,,3.23,true,true,true,true,0.5,0.333,,,true,manual
+r10_invoice_pdf,hybrid,true,Northeast Power & Light,Northeast Power & Light,2026-11-05,2026-11-05,124.87,124.87,,,2.24,true,true,true,true,1.0,1.0,,,true,manual
+r10_invoice_pdf,hybrid_zero_shot,true,Northeast Power & Light,Northeast Power & Light,2026-11-05,2026-11-05,124.87,124.87,,,2.29,true,true,true,true,0.5,0.333,,,true,manual

@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Northeast Power & Light",
+  "transaction_date": "2026-11-05",
+  "transaction_time": null,
+  "receipt_number": "INV-2026-11-48213",
+  "line_items": [
+    {
+      "description": "Electricity usage 612 kWh",
+      "quantity": "1",
+      "unit_price": "91.80",
+      "line_total": "91.80"
+    },
+    {
+      "description": "Delivery charge",
+      "quantity": "1",
+      "unit_price": "18.40",
+      "line_total": "18.40"
+    },
+    {
+      "description": "Customer charge",
+      "quantity": "1",
+      "unit_price": "6.50",
+      "line_total": "6.50"
+    }
+  ],
+  "subtotal": "116.70",
+  "tax": "8.17",
+  "discounts": null,
+  "additional_charges": [],
+  "handwritten_tip": null,
+  "handwritten_notes": [],
+  "printed_total": "124.87",
+  "handwritten_total": null,
+  "currency": "USD",
+  "payment_method": "AUTOPAY ACH",
+  "category": "Utilities",
+  "source_file": "r10_invoice_pdf.pdf",
+  "readable": true,
+  "has_prompt_injection": false
+}

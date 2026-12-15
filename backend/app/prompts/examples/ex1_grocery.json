@@ -1,0 +1,52 @@
+{
+  "vendor_name": "Green Valley Market",
+  "transaction_date": "2026-03-14",
+  "transaction_time": "18:42",
+  "receipt_number": "GV-20431",
+  "line_items": [
+    {
+      "description": "Organic Bananas",
+      "quantity": "2.15",
+      "unit_price": "0.79",
+      "line_total": "1.70"
+    },
+    {
+      "description": "Whole Milk 1 Gal",
+      "quantity": "1",
+      "unit_price": "4.29",
+      "line_total": "4.29"
+    },
+    {
+      "description": "Sourdough Bread",
+      "quantity": "1",
+      "unit_price": "5.49",
+      "line_total": "5.49"
+    },
+    {
+      "description": "Free Range Eggs 12ct",
+      "quantity": "1",
+      "unit_price": "6.19",
+      "line_total": "6.19"
+    },
+    {
+      "description": "Greek Yogurt",
+      "quantity": "2",
+      "unit_price": "1.89",
+      "line_total": "3.78"
+    }
+  ],
+  "subtotal": "21.45",
+  "tax": "0.00",
+  "discounts": null,
+  "additional_charges": [],
+  "handwritten_tip": null,
+  "handwritten_notes": [],
+  "printed_total": "21.45",
+  "handwritten_total": null,
+  "currency": "USD",
+  "payment_method": "VISA ****4421",
+  "category": "Groceries",
+  "uncertain_fields": [],
+  "field_notes": [],
+  "category_confidence": 0.95
+}

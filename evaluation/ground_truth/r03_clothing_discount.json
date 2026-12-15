@@ -1,0 +1,40 @@
+{
+  "vendor_name": "Urban Thread",
+  "transaction_date": "2026-11-02",
+  "transaction_time": "15:31",
+  "receipt_number": "UT-102938",
+  "line_items": [
+    {
+      "description": "Wool Blend Coat",
+      "quantity": "1",
+      "unit_price": "129.00",
+      "line_total": "129.00"
+    },
+    {
+      "description": "Knit Beanie",
+      "quantity": "1",
+      "unit_price": "18.00",
+      "line_total": "18.00"
+    },
+    {
+      "description": "Merino Socks 3pk",
+      "quantity": "1",
+      "unit_price": "21.00",
+      "line_total": "21.00"
+    }
+  ],
+  "subtotal": "168.00",
+  "tax": "0.00",
+  "discounts": "25.20",
+  "additional_charges": [],
+  "handwritten_tip": null,
+  "handwritten_notes": [],
+  "printed_total": "142.80",
+  "handwritten_total": null,
+  "currency": "USD",
+  "payment_method": "MASTERCARD ****5510",
+  "category": "Clothing",
+  "source_file": "r03_clothing_discount.jpg",
+  "readable": true,
+  "has_prompt_injection": false
+}

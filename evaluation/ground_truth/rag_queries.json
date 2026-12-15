@@ -1,0 +1,21 @@
+{
+  "_comment": "Labeled retrieval queries. Relevant receipts are given by dataset key: r* = image/PDF ground-truth receipts, t* = categorization training receipts. All are loaded as confirmed receipts in the separate evaluation database.",
+  "k": 5,
+  "queries": [
+    {"query": "handwritten note about a client meeting", "relevant": ["r05_handwritten_note"]},
+    {"query": "steak and salmon dinner with wine", "relevant": ["r02_restaurant_tip"]},
+    {"query": "winter coat and beanie", "relevant": ["r03_clothing_discount", "t22"]},
+    {"query": "pain reliever and vitamins from the pharmacy", "relevant": ["r04_blurry", "t15", "t30"]},
+    {"query": "electricity bill", "relevant": ["r10_invoice_pdf", "t20"]},
+    {"query": "coffee and a croissant in Paris", "relevant": ["r07_euro"]},
+    {"query": "finance textbook", "relevant": ["r08_missing_date", "t08", "t26"]},
+    {"query": "parking garage", "relevant": ["r09_unreadable"]},
+    {"query": "fresh vegetables, fruit and chicken from the grocery store", "relevant": ["r01_grocery", "t01", "t03"]},
+    {"query": "turkey sandwich lunch", "relevant": ["r06_injection"]},
+    {"query": "running shoes", "relevant": ["t23"]},
+    {"query": "flight and hotel for a trip", "relevant": ["t24", "t25"]},
+    {"query": "haircut", "relevant": ["t17"]},
+    {"query": "food delivery order", "relevant": ["t10"]},
+    {"query": "gasoline fill-up", "relevant": ["t11"]}
+  ]
+}

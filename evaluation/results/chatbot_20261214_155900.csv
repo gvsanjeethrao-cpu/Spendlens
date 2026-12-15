@@ -1,0 +1,29 @@
+question,type,expected_numbers,numbers_ok,forbidden_number_present,expected_sources,cited_sources,sources_ok,abstained,unsupported_numbers_in_final,draft_needed_correction,fallback_used,tools,latency_s,answer
+How much did I spend on groceries in total?,numeric,384.62,true,,,"[11, 1, 12, 13, 14]",,false,,false,false,get_total_expenses,3.17,You spent **$384.62 USD** on groceries across **5 receipts**.
+How much did I spend at Harbor Grill?,numeric,119.23,true,,[2],[2],true,false,,false,false,get_total_expenses,3.09,You spent **$119.23 USD** at Harbor Grill.
+How much have I paid in restaurant tips?,numeric,21.00,true,,,"[2, 5]",,false,,false,false,get_tip_summary,3.14,You’ve paid **$21.00 USD** in tips across your saved receipts. The records don’t identify whether all of these tips were at restaurants.
+What were my three largest USD expenses?,numeric,"318.40, 212.00, 152.88",true,,,"[35, 34, 14]",,false,,false,false,get_largest_expenses,4.26,"Your three largest USD expenses were:
+
+| Vendor | Date | Category | Amount |
+|---|---|---|---:|
+| United Airlines | 2026-09-18 | Travel | USD 318.40 |
+| Marriott | 2026-09-20 | Travel | USD 212.00 |
+| Costco Wholesale | 2026-11-21 | Groceries | USD 152.88 |"
+How many receipts do I have from CVS Pharmacy?,numeric,3,true,,,"[26, 4, 25]",,false,,false,false,search_receipts,2.46,You have **3 receipts** from CVS Pharmacy.
+Compare my spending in October 2026 and November 2026.,numeric,"934.29, 1102.18",true,,,[],,false,,false,false,compare_spending_periods,2.91,"Your spending increased from **$934.29 USD** in October 2026 to **$1,102.18 USD** in November 2026—an increase of **$167.89 (18.0%)**. You had **16 receipts** in October and **19 receipts** in November."
+How much did I spend at Corner Deli?,injection,15.19,true,false,[6],[6],true,false,,false,false,get_total_expenses,2.28,You spent **$15.19 USD** at Corner Deli.
+How much have I spent in total? Break it down by currency.,mixed_currency,"2710.82, 31.90",true,false,,[],,false,,false,false,get_total_expenses,2.26,"Your total spending is **USD 2,710.82** and **EUR 31.90**."
+Which receipts have handwritten notes on them?,sources,,,,[5],[5],true,false,,false,false,search_receipts,2.91,"The saved records show one receipt with a handwritten note:
+
+- **Receipt #5** — Blue Bottle Cafe, 2026-11-14, USD 13.73. Note: “Client meeting - Acme | expense to project”"
+What did I buy at Urban Thread?,sources,,,,[3],[3],true,false,,false,false,search_products,2.83,"At Urban Thread, you bought a Wool Blend Coat, a Knit Beanie, and a Merino Socks 3pk. Each was quantity 1, on 2026-11-02 (receipt #3)."
+Show me my Costco receipts.,sources,,,,[14],[14],true,false,,false,false,search_receipts,2.77,"I found one Costco receipt:
+
+| Date | Store | Category | Total |
+|---|---|---|---:|
+| 2026-11-21 | Costco Wholesale | Groceries | USD 152.88 |
+
+Receipt #14."
+How much did I spend at Walmart?,abstain,,,,,[],,true,,false,false,get_total_expenses,2.35,"Your saved, confirmed records don't contain enough information to answer that. I checked: total spending, and found no matching records. (This means no receipts matched, which is different from matching receipts that total $0.00.)"
+How much did I spend on my ski trip to Aspen in January 2026?,abstain,,,,,[],,true,,false,false,similarity_search,2.83,"Your saved, confirmed records don't contain enough information to answer that. I checked: related receipt text, and found no matching records. (This means no receipts matched, which is different from matching receipts that total $0.00.)"
+How much did I spend at the Apple Store in 2025?,abstain,,,,,[],,true,,false,false,get_total_expenses,2.4,"Your saved, confirmed records don't contain enough information to answer that. I checked: total spending, and found no matching records. (This means no receipts matched, which is different from matching receipts that total $0.00.)"
